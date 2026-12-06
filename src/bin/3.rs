@@ -63,14 +63,17 @@ fn main() {
     }
 
     let mut result = 0;
+    let mut result2 = 0;
 
     for i in 0..height {
         for j in 0..width {
             if trees[i][j] == 1 {
                 result += count_trees_rotated(i, j, &trees);
+                result2 += count_trees(i, j, &trees);
             }
         }
     }
 
     println!("{}", result);
+    println!("{}", result2);
 }
