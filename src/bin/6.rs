@@ -1,4 +1,3 @@
-use std::collections::{HashMap, VecDeque}
 use std::collections::{HashMap, VecDeque};
 use std::fs;
 
@@ -116,7 +115,7 @@ fn main() {
     let input = fs::read_to_string("input/6.txt").expect("could not read input/6.txt");
     let graph = parse(&input);
 
-    println!("{}", peel(graph.clone())); 
+    println!("{}", peel(graph.clone()));
 
     let p1 = Node {
         id: 1,
@@ -138,4 +137,3 @@ fn main() {
     let candidates = locate(&graph, target, p1, p2, p3);
     println!("{:?}", candidates);
 }
-
